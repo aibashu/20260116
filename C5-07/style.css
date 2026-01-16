@@ -1,0 +1,15 @@
+@charset "utf-8";
+
+div id="loading">
+  <div class="spinner"></div>
+</div>
+
+<!-- メインコンテンツ -->
+<div id="main">
+  <h1>ローディング画面</h1>
+  <p>HTML + CSS + JavaScript を使って、ローディング画面をシンプルに実装するサンプルコードです。</p>
+  <p>
+    ページを開くと画面中央に円が表示され、ローディング画面がフェードアウトし、メインのページが表示される仕組みになっています。
+  </p>
+   </p>
+  <img src='https://images.unsplash.com/photo-1608263963915-e668cd4e4e5d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NDA2NDI0MjN8&ixlib=rb-4.0.3&q=85'a
